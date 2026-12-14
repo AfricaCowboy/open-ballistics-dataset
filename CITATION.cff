@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and credit 'Data from BallisticCalculator.com' with a link to https://ballisticcalculator.com/data."
+title: "BallisticCalculator.com Open Ballistics Dataset"
+type: dataset
+authors:
+  - name: "BallisticCalculator.com"
+    website: "https://ballisticcalculator.com/"
+version: "0.2.0"
+date-released: "2026-12-14"
+url: "https://ballisticcalculator.com/data"
+repository-code: "https://github.com/AfricaCowboy/open-ballistics-dataset"
+license: CC-BY-4.0
+keywords:
+  - ballistics
+  - bullet length
+  - twist rate
+  - ballistic coefficient
+  - drag model
+  - trajectory
+  - exterior ballistics
+abstract: >-
+  Bullet lengths for twist-rate and stability calculations, factory-load
+  inputs and solver-computed trajectory tables for popular rifle cartridges,
+  and the standard G1, G2, G5, G6, G7 and G8 drag tables.

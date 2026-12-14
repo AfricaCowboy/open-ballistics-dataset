@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ballisticcalculator.com/data/schema/drag.schema.json",
+  "title": "Standard drag table row",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "mach",
+    "cd"
+  ],
+  "properties": {
+    "mach": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 6
+    },
+    "cd": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 2
+    }
+  }
+}

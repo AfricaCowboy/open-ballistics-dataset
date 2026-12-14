@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ballisticcalculator.com/data/schema/bullets.schema.json",
+  "title": "Bullet length record",
+  "description": "One row of data/bullets.csv, or one element of data/bullets.json. Lengths and diameters in inches, weight in grains.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "bullet_id",
+    "manufacturer",
+    "bullet_name",
+    "diameter_in",
+    "weight_gr",
+    "length_in",
+    "length_calibers",
+    "source",
+    "source_type",
+    "source_name"
+  ],
+  "properties": {
+    "bullet_id": {
+      "type": "string",
+      "pattern": "^bl-[0-9]{4,}$",
+      "description": "Stable identifier. Never reused or renumbered between releases."
+    },
+    "manufacturer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bullet_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "diameter_in": {
+      "type": "number",
+      "exclusiveMinimum": 0.1,
+      "maximum": 1.0
+    },
+    "weight_gr": {
+      "type": "number",
+      "minimum": 5,
+      "maximum": 2000
+    },
+    "length_in": {
+      "type": "number",
+      "exclusiveMinimum": 0.1,
+      "maximum": 6,
+      "description": "Overall length, tip included."
+    },
+    "tip_length_in": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 2,
+      "description": "Tip length when recorded; null or blank otherwise."
+    },
+    "length_calibers": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 12,
+      "description": "length_in / diameter_in (L/D). Derived."
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "jbm-community-list",
+        "ballisticcalculator"
+      ],
+      "description": "jbm-community-list: from the community bullet length list formerly hosted by JBM Ballistics. ballisticcalculator: added by BallisticCalculator.com."
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "manufacturer",
+        "measured",
+        "compilation",
+        "contributor"
+      ]
+    },
+    "source_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

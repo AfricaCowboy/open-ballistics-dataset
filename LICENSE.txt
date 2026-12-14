@@ -1,0 +1,4 @@
+BallisticCalculator.com Open Ballistics Dataset 0.2.0
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Data from BallisticCalculator.com (https://ballisticcalculator.com/data), CC BY 4.0
+Bullet lengths: JBM Ballistics community list, https://jbmballistics.com/downloads.html. Thanks to JBM and the original contributors. Retain per-load manufacturer attribution. Trademarks belong to their owners.

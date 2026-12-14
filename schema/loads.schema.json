@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ballisticcalculator.com/data/schema/loads.schema.json",
+  "title": "Factory load input record",
+  "description": "One row of data/cartridge-tables/loads.csv.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "cartridge_slug",
+    "load_slug",
+    "maker",
+    "bullet_weight_gr",
+    "ballistic_coefficient",
+    "drag_model",
+    "muzzle_velocity_fps",
+    "source_name",
+    "source_url"
+  ],
+  "properties": {
+    "cartridge_slug": {
+      "type": "string"
+    },
+    "cartridge_name": {
+      "type": "string"
+    },
+    "load_slug": {
+      "type": "string"
+    },
+    "load_name": {
+      "type": "string"
+    },
+    "maker": {
+      "type": "string"
+    },
+    "product": {
+      "type": "string"
+    },
+    "bullet_weight_gr": {
+      "type": "number"
+    },
+    "ballistic_coefficient": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "drag_model": {
+      "type": "string",
+      "enum": [
+        "G1",
+        "G2",
+        "G5",
+        "G6",
+        "G7",
+        "G8"
+      ]
+    },
+    "muzzle_velocity_fps": {
+      "type": "number"
+    },
+    "zero_range_yd": {
+      "type": "number"
+    },
+    "sight_height_in": {
+      "type": "number"
+    },
+    "wind_speed_mph": {
+      "type": "number"
+    },
+    "wind_angle_deg": {
+      "type": "number"
+    },
+    "shot_angle_deg": {
+      "type": "number"
+    },
+    "altitude_ft": {
+      "type": "number"
+    },
+    "temperature_f": {
+      "type": "number"
+    },
+    "pressure_inhg": {
+      "type": "number"
+    },
+    "pressure_type": {
+      "type": "string",
+      "enum": [
+        "seaLevel",
+        "station"
+      ]
+    },
+    "humidity_pct": {
+      "type": "number"
+    },
+    "max_range_yd": {
+      "type": "number"
+    },
+    "step_yd": {
+      "type": "number"
+    },
+    "source_name": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string"
+    }
+  }
+}

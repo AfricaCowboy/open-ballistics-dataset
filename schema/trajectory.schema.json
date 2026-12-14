@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ballisticcalculator.com/data/schema/trajectory.schema.json",
+  "title": "Cartridge trajectory table row",
+  "description": "One row per range step per load in data/cartridge-tables/{cartridge}.csv. Negative drop means the bullet is below the line of sight.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "cartridge_slug",
+    "load_slug",
+    "range_yd",
+    "drop_in",
+    "drop_moa",
+    "drop_mil",
+    "wind_in",
+    "wind_moa",
+    "wind_mil",
+    "velocity_fps",
+    "energy_ft_lb",
+    "time_of_flight_s"
+  ],
+  "properties": {
+    "cartridge_slug": {
+      "type": "string"
+    },
+    "load_slug": {
+      "type": "string"
+    },
+    "range_yd": {
+      "type": "number",
+      "minimum": 0
+    },
+    "drop_in": {
+      "type": "number"
+    },
+    "drop_moa": {
+      "type": "number"
+    },
+    "drop_mil": {
+      "type": "number"
+    },
+    "wind_in": {
+      "type": "number"
+    },
+    "wind_moa": {
+      "type": "number"
+    },
+    "wind_mil": {
+      "type": "number"
+    },
+    "velocity_fps": {
+      "type": "number",
+      "minimum": 0
+    },
+    "energy_ft_lb": {
+      "type": "number",
+      "minimum": 0
+    },
+    "time_of_flight_s": {
+      "type": "number",
+      "minimum": 0
+    }
+  }
+}

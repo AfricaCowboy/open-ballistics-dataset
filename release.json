@@ -1,0 +1,486 @@
+{
+  "version": "0.2.0",
+  "releaseDate": "2026-12-14",
+  "bulletFile": {
+    "name": "Bullet length table",
+    "description": "Community bullet lengths and tip lengths, cleaned and deduplicated for stability work.",
+    "count": 2656,
+    "csv": "/data/files/bullets.csv",
+    "json": "/data/files/bullets.json"
+  },
+  "bulletCount": 2656,
+  "bulletOriginalCount": 2666,
+  "bulletDuplicatesRemoved": 10,
+  "cartridgeCount": 16,
+  "loadCount": 43,
+  "trajectoryCount": 793,
+  "loadFile": {
+    "name": "Factory-load inputs",
+    "description": "Manufacturer BC and muzzle velocity, solver conditions and per-load source links.",
+    "count": 43,
+    "csv": "/data/files/cartridge-tables/loads.csv",
+    "json": "/data/files/cartridge-tables/loads.json"
+  },
+  "trajectories": [
+    {
+      "name": "6.5 Creedmoor trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 63,
+      "csv": "/data/files/cartridge-tables/65-creedmoor.csv",
+      "json": "/data/files/cartridge-tables/65-creedmoor.json"
+    },
+    {
+      "name": ".308 Winchester trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 63,
+      "csv": "/data/files/cartridge-tables/308-winchester.csv",
+      "json": "/data/files/cartridge-tables/308-winchester.json"
+    },
+    {
+      "name": ".223 Remington trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 39,
+      "csv": "/data/files/cartridge-tables/223-remington.csv",
+      "json": "/data/files/cartridge-tables/223-remington.json"
+    },
+    {
+      "name": "5.56 NATO trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 39,
+      "csv": "/data/files/cartridge-tables/556-nato.csv",
+      "json": "/data/files/cartridge-tables/556-nato.json"
+    },
+    {
+      "name": ".30-06 Springfield trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 63,
+      "csv": "/data/files/cartridge-tables/30-06-springfield.csv",
+      "json": "/data/files/cartridge-tables/30-06-springfield.json"
+    },
+    {
+      "name": ".300 Winchester Magnum trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 63,
+      "csv": "/data/files/cartridge-tables/300-win-mag.csv",
+      "json": "/data/files/cartridge-tables/300-win-mag.json"
+    },
+    {
+      "name": ".270 Winchester trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 63,
+      "csv": "/data/files/cartridge-tables/270-winchester.csv",
+      "json": "/data/files/cartridge-tables/270-winchester.json"
+    },
+    {
+      "name": ".243 Winchester trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 42,
+      "csv": "/data/files/cartridge-tables/243-winchester.csv",
+      "json": "/data/files/cartridge-tables/243-winchester.json"
+    },
+    {
+      "name": "6.5 PRC trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 42,
+      "csv": "/data/files/cartridge-tables/65-prc.csv",
+      "json": "/data/files/cartridge-tables/65-prc.json"
+    },
+    {
+      "name": ".300 Blackout trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 26,
+      "csv": "/data/files/cartridge-tables/300-blackout.csv",
+      "json": "/data/files/cartridge-tables/300-blackout.json"
+    },
+    {
+      "name": "7mm Remington Magnum trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 63,
+      "csv": "/data/files/cartridge-tables/7mm-rem-mag.csv",
+      "json": "/data/files/cartridge-tables/7mm-rem-mag.json"
+    },
+    {
+      "name": "7mm PRC trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 63,
+      "csv": "/data/files/cartridge-tables/7mm-prc.csv",
+      "json": "/data/files/cartridge-tables/7mm-prc.json"
+    },
+    {
+      "name": ".300 PRC trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 42,
+      "csv": "/data/files/cartridge-tables/300-prc.csv",
+      "json": "/data/files/cartridge-tables/300-prc.json"
+    },
+    {
+      "name": "6mm Creedmoor trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 63,
+      "csv": "/data/files/cartridge-tables/6mm-creedmoor.csv",
+      "json": "/data/files/cartridge-tables/6mm-creedmoor.json"
+    },
+    {
+      "name": ".22-250 Remington trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 26,
+      "csv": "/data/files/cartridge-tables/22-250-remington.csv",
+      "json": "/data/files/cartridge-tables/22-250-remington.json"
+    },
+    {
+      "name": ".30-30 Winchester trajectories",
+      "description": "Solver outputs for every published load at the cartridge page's range steps.",
+      "count": 33,
+      "csv": "/data/files/cartridge-tables/30-30-winchester.csv",
+      "json": "/data/files/cartridge-tables/30-30-winchester.json"
+    }
+  ],
+  "drags": [
+    {
+      "name": "G1 standard drag table",
+      "description": "Reference-projectile drag coefficient against Mach number; identical to the solver table.",
+      "count": 79,
+      "csv": "/data/files/drag/g1.csv",
+      "json": "/data/files/drag/g1.json"
+    },
+    {
+      "name": "G2 standard drag table",
+      "description": "Reference-projectile drag coefficient against Mach number; identical to the solver table.",
+      "count": 85,
+      "csv": "/data/files/drag/g2.csv",
+      "json": "/data/files/drag/g2.json"
+    },
+    {
+      "name": "G5 standard drag table",
+      "description": "Reference-projectile drag coefficient against Mach number; identical to the solver table.",
+      "count": 76,
+      "csv": "/data/files/drag/g5.csv",
+      "json": "/data/files/drag/g5.json"
+    },
+    {
+      "name": "G6 standard drag table",
+      "description": "Reference-projectile drag coefficient against Mach number; identical to the solver table.",
+      "count": 79,
+      "csv": "/data/files/drag/g6.csv",
+      "json": "/data/files/drag/g6.json"
+    },
+    {
+      "name": "G7 standard drag table",
+      "description": "Reference-projectile drag coefficient against Mach number; identical to the solver table.",
+      "count": 84,
+      "csv": "/data/files/drag/g7.csv",
+      "json": "/data/files/drag/g7.json"
+    },
+    {
+      "name": "G8 standard drag table",
+      "description": "Reference-projectile drag coefficient against Mach number; identical to the solver table.",
+      "count": 78,
+      "csv": "/data/files/drag/g8.csv",
+      "json": "/data/files/drag/g8.json"
+    }
+  ],
+  "sources": [
+    {
+      "cartridge": "6.5 Creedmoor",
+      "load": "140 gr ELD Match",
+      "maker": "Hornady",
+      "source": "Hornady Match 6.5 Creedmoor 140 gr ELD Match (published G7 BC 0.326, 2710 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/6-5-creedmoor-140-gr-eld-match"
+    },
+    {
+      "cartridge": "6.5 Creedmoor",
+      "load": "143 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter 6.5 Creedmoor 143 gr ELD-X (published G7 BC 0.315, 2700 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/6-5-creedmoor-143-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": "6.5 Creedmoor",
+      "load": "147 gr ELD Match",
+      "maker": "Hornady",
+      "source": "Hornady Match 6.5 Creedmoor 147 gr ELD Match (published G7 BC 0.351, 2695 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/6-5-creedmoor-147-gr-eld-match"
+    },
+    {
+      "cartridge": ".308 Winchester",
+      "load": "168 gr ELD Match",
+      "maker": "Hornady",
+      "source": "Hornady Match .308 Win 168 gr ELD Match (published G7 BC 0.270, 2700 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/308-win-168-gr-eld-match"
+    },
+    {
+      "cartridge": ".308 Winchester",
+      "load": "175 gr MatchKing",
+      "maker": "Sierra",
+      "source": "Sierra 175 gr HPBT MatchKing (published G7 BC 0.243), factory match velocity 2600 fps",
+      "url": "https://www.sierrabullets.com/product/30-cal-308-175-gr-hpbt-matchking/"
+    },
+    {
+      "cartridge": ".308 Winchester",
+      "load": "150 gr SST",
+      "maker": "Hornady",
+      "source": "Hornady .308 Win 150 gr SST (published G1 BC 0.415, 2820 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/308-win-150-gr-sst-superformance"
+    },
+    {
+      "cartridge": ".223 Remington",
+      "load": "55 gr V-MAX",
+      "maker": "Hornady",
+      "source": "Hornady Varmint Express .223 Rem 55 gr V-MAX (published G1 BC 0.255, 3240 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/223-rem-55-gr-v-max-varmint-express"
+    },
+    {
+      "cartridge": ".223 Remington",
+      "load": "69 gr MatchKing",
+      "maker": "Sierra",
+      "source": "Sierra 69 gr HPBT MatchKing (published G7 BC 0.155), 2850 fps from a 22 inch barrel",
+      "url": "https://www.sierrabullets.com/product/22-cal-224-69-gr-hpbt-matchking/"
+    },
+    {
+      "cartridge": ".223 Remington",
+      "load": "77 gr MatchKing",
+      "maker": "Sierra",
+      "source": "Sierra 77 gr HPBT MatchKing (published G7 BC 0.191), 2750 fps factory match velocity",
+      "url": "https://www.sierrabullets.com/product/22-cal-224-77-gr-hpbt-matchking/"
+    },
+    {
+      "cartridge": "5.56 NATO",
+      "load": "55 gr M193",
+      "maker": "Federal / Lake City",
+      "source": "M193 55 gr FMJ-BT service load (published G1 BC 0.243, 3165 fps nominal from 20 inch)",
+      "url": "https://www.federalpremium.com/rifle/american-eagle-rifle/11-XM193.html"
+    },
+    {
+      "cartridge": "5.56 NATO",
+      "load": "62 gr M855",
+      "maker": "Federal / Lake City",
+      "source": "M855 62 gr FMJ service load (published G1 BC 0.304, 3020 fps nominal from 20 inch)",
+      "url": "https://www.federalpremium.com/rifle/american-eagle-rifle/11-XM855.html"
+    },
+    {
+      "cartridge": "5.56 NATO",
+      "load": "77 gr OTM",
+      "maker": "Black Hills / Sierra",
+      "source": "Sierra 77 gr MatchKing OTM (published G7 BC 0.191), Mk 262 class velocity 2750 fps",
+      "url": "https://www.sierrabullets.com/product/22-cal-224-77-gr-hpbt-matchking/"
+    },
+    {
+      "cartridge": ".30-06 Springfield",
+      "load": "150 gr SST",
+      "maker": "Hornady",
+      "source": "Hornady .30-06 150 gr SST Superformance (published G1 BC 0.415, 2910 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/30-06-sprg-150-gr-sst-superformance"
+    },
+    {
+      "cartridge": ".30-06 Springfield",
+      "load": "168 gr MatchKing",
+      "maker": "Sierra",
+      "source": "Sierra 168 gr HPBT MatchKing (published G7 BC 0.224), 2700 fps factory match velocity",
+      "url": "https://www.sierrabullets.com/product/30-cal-308-168-gr-hpbt-matchking/"
+    },
+    {
+      "cartridge": ".30-06 Springfield",
+      "load": "178 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter .30-06 178 gr ELD-X (published G7 BC 0.268, 2750 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/30-06-sprg-178-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": ".300 Winchester Magnum",
+      "load": "180 gr AccuBond",
+      "maker": "Nosler",
+      "source": "Nosler 180 gr AccuBond (published G1 BC 0.507), Trophy Grade .300 Win Mag 2960 fps",
+      "url": "https://www.nosler.com/pages/accubond"
+    },
+    {
+      "cartridge": ".300 Winchester Magnum",
+      "load": "190 gr MatchKing",
+      "maker": "Sierra",
+      "source": "Sierra 190 gr HPBT MatchKing (published G7 BC 0.268), 2900 fps factory match velocity",
+      "url": "https://www.sierrabullets.com/product/30-cal-308-190-gr-hpbt-matchking/"
+    },
+    {
+      "cartridge": ".300 Winchester Magnum",
+      "load": "200 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter .300 Win Mag 200 gr ELD-X (published G7 BC 0.326, 2850 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/300-win-mag-200-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": ".270 Winchester",
+      "load": "130 gr SST",
+      "maker": "Hornady",
+      "source": "Hornady .270 Win 130 gr SST Superformance (published G1 BC 0.460, 3060 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/270-win-130-gr-sst-superformance"
+    },
+    {
+      "cartridge": ".270 Winchester",
+      "load": "145 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter .270 Win 145 gr ELD-X (published G7 BC 0.268, 2970 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/270-win-145-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": ".270 Winchester",
+      "load": "150 gr Partition",
+      "maker": "Nosler",
+      "source": "Nosler 150 gr Partition (published G1 BC 0.465), Trophy Grade .270 Win 2850 fps",
+      "url": "https://www.nosler.com/pages/partition"
+    },
+    {
+      "cartridge": ".243 Winchester",
+      "load": "58 gr V-MAX",
+      "maker": "Hornady",
+      "source": "Hornady Varmint Express .243 Win 58 gr V-MAX (published G1 BC 0.250, 3925 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/243-win-58-gr-v-max-superformance-varmint"
+    },
+    {
+      "cartridge": ".243 Winchester",
+      "load": "95 gr SST",
+      "maker": "Hornady",
+      "source": "Hornady .243 Win 95 gr SST Superformance (published G1 BC 0.355, 3025 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/243-win-95-gr-sst-superformance"
+    },
+    {
+      "cartridge": "6.5 PRC",
+      "load": "143 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter 6.5 PRC 143 gr ELD-X (published G7 BC 0.315, 2960 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/6-5-prc-143-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": "6.5 PRC",
+      "load": "147 gr ELD Match",
+      "maker": "Hornady",
+      "source": "Hornady Match 6.5 PRC 147 gr ELD Match (published G7 BC 0.351, 2910 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/6-5-prc-147-gr-eld-match"
+    },
+    {
+      "cartridge": ".300 Blackout",
+      "load": "110 gr V-MAX (supersonic)",
+      "maker": "Hornady",
+      "source": "Hornady BLACK .300 Blackout 110 gr V-MAX (published G1 BC 0.290, 2375 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/300-blackout-110-gr-v-max-black"
+    },
+    {
+      "cartridge": ".300 Blackout",
+      "load": "208 gr A-MAX (subsonic)",
+      "maker": "Hornady",
+      "source": "Hornady .300 Blackout 208 gr A-MAX subsonic (published G1 BC 0.648, 1020 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/300-blackout-208-gr-a-max-subsonic"
+    },
+    {
+      "cartridge": "7mm Remington Magnum",
+      "load": "162 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter 7mm Rem Mag 162 gr ELD-X (published G7 BC 0.315, 2940 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/7mm-rem-mag-162-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": "7mm Remington Magnum",
+      "load": "154 gr SST",
+      "maker": "Hornady",
+      "source": "Hornady Superformance 7mm Rem Mag 154 gr SST (published G1 BC 0.530, 3035 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/7mm-rem-mag-154-gr-sst-superformance"
+    },
+    {
+      "cartridge": "7mm Remington Magnum",
+      "load": "175 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter 7mm Rem Mag 175 gr ELD-X (published G7 BC 0.347, 2800 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/7mm-rem-mag-175-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": "7mm PRC",
+      "load": "180 gr ELD Match",
+      "maker": "Hornady",
+      "source": "Hornady Match 7mm PRC 180 gr ELD Match (published G7 BC 0.354, 2975 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/7mm-prc-180-gr-eld-match"
+    },
+    {
+      "cartridge": "7mm PRC",
+      "load": "175 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter 7mm PRC 175 gr ELD-X (published G7 BC 0.347, 3000 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/7mm-prc-175-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": "7mm PRC",
+      "load": "160 gr CX",
+      "maker": "Hornady",
+      "source": "Hornady Outfitter 7mm PRC 160 gr CX (published G7 BC 0.317, 3000 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/7mm-prc-160-gr-cx-outfitter"
+    },
+    {
+      "cartridge": ".300 PRC",
+      "load": "225 gr ELD Match",
+      "maker": "Hornady",
+      "source": "Hornady Match .300 PRC 225 gr ELD Match (published G7 BC 0.391, 2810 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/300-prc-225-gr-eld-match"
+    },
+    {
+      "cartridge": ".300 PRC",
+      "load": "212 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter .300 PRC 212 gr ELD-X (published G7 BC 0.336, 2860 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/300-prc-212-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": "6mm Creedmoor",
+      "load": "108 gr ELD Match",
+      "maker": "Hornady",
+      "source": "Hornady Match 6mm Creedmoor 108 gr ELD Match (published G7 BC 0.270, 2960 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/6mm-creedmoor-108-gr-eld-match"
+    },
+    {
+      "cartridge": "6mm Creedmoor",
+      "load": "103 gr ELD-X",
+      "maker": "Hornady",
+      "source": "Hornady Precision Hunter 6mm Creedmoor 103 gr ELD-X (published G7 BC 0.256, 3050 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/6mm-creedmoor-103-gr-eld-x-precision-hunter"
+    },
+    {
+      "cartridge": "6mm Creedmoor",
+      "load": "105 gr Hybrid Target",
+      "maker": "Berger",
+      "source": "Berger 6mm 105 gr Hybrid Target (published G7 BC 0.278), 3000 fps factory match velocity",
+      "url": "https://bergerbullets.com/product/6mm-105-grain-hybrid-target/"
+    },
+    {
+      "cartridge": ".22-250 Remington",
+      "load": "55 gr V-MAX",
+      "maker": "Hornady",
+      "source": "Hornady Varmint Express .22-250 Rem 55 gr V-MAX (published G1 BC 0.255, 3680 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/22-250-rem-55-gr-v-max-varmint-express"
+    },
+    {
+      "cartridge": ".22-250 Remington",
+      "load": "50 gr V-MAX",
+      "maker": "Hornady",
+      "source": "Hornady Superformance Varmint .22-250 Rem 50 gr V-MAX (published G1 BC 0.242, 3900 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/22-250-rem-50-gr-v-max-superformance-varmint"
+    },
+    {
+      "cartridge": ".30-30 Winchester",
+      "load": "160 gr FTX",
+      "maker": "Hornady",
+      "source": "Hornady LEVERevolution .30-30 Win 160 gr FTX (published G1 BC 0.330, 2400 fps)",
+      "url": "https://www.hornady.com/ammunition/rifle/30-30-win-160-gr-ftx-leverevolution"
+    },
+    {
+      "cartridge": ".30-30 Winchester",
+      "load": "150 gr RN",
+      "maker": "Winchester",
+      "source": "Winchester Super-X .30-30 Win 150 gr Power-Point (published G1 BC 0.218, 2390 fps)",
+      "url": "https://winchester.com/Products/rifle-ammunition/Super-X/Power-Point/X30306"
+    },
+    {
+      "cartridge": ".30-30 Winchester",
+      "load": "170 gr RN",
+      "maker": "Winchester",
+      "source": "Winchester Super-X .30-30 Win 170 gr Power-Point (published G1 BC 0.254, 2200 fps)",
+      "url": "https://winchester.com/Products/rifle-ammunition/Super-X/Power-Point/X30307"
+    }
+  ],
+  "zip": "/data/files/cartridge-tables/all-trajectories.zip"
+}
